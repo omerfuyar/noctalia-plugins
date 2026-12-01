@@ -11,8 +11,8 @@
 [[plugin]]
 id = "omerfuyar/screen-control"
 name = "Screen Control"
-version = "1.6.3"
-updated_at = 1795511928
+version = "1.6.4"
+updated_at = 1796123127
 added_at = 1793330113
 author = "omerfuyar"
 license = "MIT"
