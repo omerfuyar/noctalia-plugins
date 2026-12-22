@@ -89,8 +89,8 @@ tags = ["bar", "hyprland", "language"]
 [[plugin]]
 id = "omerfuyar/plugin-hub"
 name = "Plugin Hub"
-version = "1.4.0"
-updated_at = 1795535118
+version = "1.4.1"
+updated_at = 1797908477
 added_at = 1793983092
 author = "omerfuyar"
 license = "MIT"
